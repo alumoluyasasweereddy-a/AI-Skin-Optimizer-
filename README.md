@@ -38,6 +38,8 @@ A fault-tolerant, hybrid AI decision engine built with Streamlit. The system orc
 <summary>View Model Output Dashboard Screen</summary>
 <br>
 <img src="images/Screenshot (162).jpg" alt="Predictive Model Classification and Dynamic Generative Recommendations Dashboard" width="100%">
+   <img width="1920" height="1080" alt="Screenshot (165)" src="https://github.com/user-attachments/assets/c77413dd-2fb6-425f-ba54-e04ec75740e4" />
+
 <p><i>Figure 3: Production panel blending Scikit-Learn predictions with real-time Gemini recommendations.</i></p>
 </details>
 
